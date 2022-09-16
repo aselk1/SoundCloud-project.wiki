@@ -1,3 +1,3 @@
 # Welcome to the SoundCloud-project wiki!
 
-[API Documentation](WikiPage)
+[API Documentation](API Documentation)
