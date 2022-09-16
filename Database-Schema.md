@@ -1,1 +1,1 @@
-adfv
+![Database Schema picture](https://github.com/aselk1/SoundCloud-project/blob/main/db-schema.png?raw=true)
