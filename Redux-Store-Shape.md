@@ -1,3 +1,4 @@
+```json
 store = {
   session: {},
   songs: {
@@ -17,3 +18,4 @@ store = {
     },
   },
 };
+json```
