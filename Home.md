@@ -6,6 +6,4 @@
 
 [Feature List](https://github.com/aselk1/SoundCloud-project/wiki/Feature-List)
 
-[Database Schema](https://github.com/aselk1/SoundCloud-project/wiki/Database-Schema)
-
-[Database Schema](https://github.com/aselk1/SoundCloud-project/wiki/Database-Schema)
+[Redux Store Shape](https://github.com/aselk1/SoundCloud-project/wiki/Redux-Store-Shape)
